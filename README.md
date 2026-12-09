@@ -14,6 +14,7 @@ Submitted codes are automatically pushed into this repository.
 | [0055-jump-game](https://github.com/kishanbm19/DSA-Leetcode/tree/master/0055-jump-game) |
 | [0063-unique-paths-ii](https://github.com/kishanbm19/DSA-Leetcode/tree/main/0063-unique-paths-ii/) | Medium |
 | [0064-minimum-path-sum](https://github.com/kishanbm19/DSA-Leetcode/tree/main/0064-minimum-path-sum/) | Medium |
+| [0078-subsets](https://github.com/kishanbm19/DSA-Leetcode/tree/master/0078-subsets) |
 | [0119-pascals-triangle-ii](https://github.com/kishanbm19/DSA-Leetcode/tree/main/0119-pascals-triangle-ii/) | Easy |
 | [0128-longest-consecutive-sequence](https://github.com/kishanbm19/DSA-Leetcode/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0134-gas-station](https://github.com/kishanbm19/DSA-Leetcode/tree/master/0134-gas-station) |
@@ -308,6 +309,7 @@ Submitted codes are automatically pushed into this repository.
 | ------- |
 | [0046-permutations](https://github.com/kishanbm19/leetcode_solutions/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/kishanbm19/leetcode_solutions/tree/master/0047-permutations-ii) |
+| [0078-subsets](https://github.com/kishanbm19/DSA-Leetcode/tree/master/0078-subsets) |
 | [0257-binary-tree-paths](https://github.com/kishanbm19/DSA-Leetcode/tree/master/0257-binary-tree-paths) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/kishanbm19/DSA-Leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Linked List
@@ -368,6 +370,7 @@ Submitted codes are automatically pushed into this repository.
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/kishanbm19/DSA-Leetcode/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/kishanbm19/leetcode_solutions/tree/master/0136-single-number) |
 | [0645-set-mismatch](https://github.com/kishanbm19/leetcode_solutions/tree/master/0645-set-mismatch) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/kishanbm19/DSA-Leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
