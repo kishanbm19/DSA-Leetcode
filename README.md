@@ -258,6 +258,7 @@ Submitted codes are automatically pushed into this repository.
 | [0003-longest-substring-without-repeating-characters](https://github.com/kishanbm19/leetcode_solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/kishanbm19/leetcode_solutions/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/kishanbm19/leetcode_solutions/tree/master/0013-roman-to-integer) |
+| [0022-generate-parentheses](https://github.com/kishanbm19/DSA-Leetcode/tree/master/0022-generate-parentheses) |
 | [0049-group-anagrams](https://github.com/kishanbm19/leetcode_solutions/tree/master/0049-group-anagrams) |
 | [0257-binary-tree-paths](https://github.com/kishanbm19/DSA-Leetcode/tree/master/0257-binary-tree-paths) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/kishanbm19/DSA-Leetcode/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
@@ -308,6 +309,7 @@ Submitted codes are automatically pushed into this repository.
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/kishanbm19/DSA-Leetcode/tree/master/0022-generate-parentheses) |
 | [0046-permutations](https://github.com/kishanbm19/leetcode_solutions/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/kishanbm19/leetcode_solutions/tree/master/0047-permutations-ii) |
 | [0077-combinations](https://github.com/kishanbm19/DSA-Leetcode/tree/master/0077-combinations) |
@@ -392,6 +394,7 @@ Submitted codes are automatically pushed into this repository.
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/kishanbm19/DSA-Leetcode/tree/master/0022-generate-parentheses) |
 | [0045-jump-game-ii](https://github.com/kishanbm19/DSA-Leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/kishanbm19/DSA-Leetcode/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/kishanbm19/DSA-Leetcode/tree/main/0062-unique-paths/) | Medium |
@@ -408,6 +411,7 @@ Submitted codes are automatically pushed into this repository.
 ## Bracket Sequences
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/kishanbm19/DSA-Leetcode/tree/master/0022-generate-parentheses) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/kishanbm19/DSA-Leetcode/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/kishanbm19/DSA-Leetcode/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 ## Binary Search Tree
