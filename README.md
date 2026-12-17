@@ -55,6 +55,7 @@ Submitted codes are automatically pushed into this repository.
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/kishanbm19/DSA-Leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1672-richest-customer-wealth](https://github.com/kishanbm19/DSA-Leetcode/tree/main/1672-richest-customer-wealth/) | Easy |
 | [1679-max-number-of-k-sum-pairs](https://github.com/kishanbm19/DSA-Leetcode/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
+| [1800-maximum-ascending-subarray-sum](https://github.com/kishanbm19/DSA-Leetcode/tree/master/1800-maximum-ascending-subarray-sum) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/kishanbm19/DSA-Leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/kishanbm19/DSA-Leetcode/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/kishanbm19/DSA-Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
