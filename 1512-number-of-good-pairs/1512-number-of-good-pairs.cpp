@@ -3,9 +3,12 @@ public:
     int numIdenticalPairs(vector<int>& nums) {
         
         int cnt=0;
-        for(int i=0;i<nums.size()-1;i++){
-            for(int j=i+1;j<nums.size();j++){
-                if(nums[i]==nums[j])cnt++;
+        unordered_map<int,int>mpp;
+        for(int x:nums)mpp[x]++;
+        for(int x:nums){
+            if(mpp.find(x)!=mpp.end()){
+                mpp[x]--;
+                cnt+=mpp[x];
             }
         }
         return cnt;
