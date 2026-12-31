@@ -520,4 +520,8 @@ Submitted codes are automatically pushed into this repository.
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/kishanbm19/DSA-Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/kishanbm19/DSA-Leetcode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
