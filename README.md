@@ -260,6 +260,7 @@ Submitted codes are automatically pushed into this repository.
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/kishanbm19/DSA-Leetcode/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0278-first-bad-version](https://github.com/kishanbm19/DSA-Leetcode/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/kishanbm19/leetcode_solutions/tree/master/0349-intersection-of-two-arrays) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/kishanbm19/DSA-Leetcode/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/kishanbm19/DSA-Leetcode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -524,4 +525,8 @@ Submitted codes are automatically pushed into this repository.
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/kishanbm19/DSA-Leetcode/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/kishanbm19/DSA-Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
